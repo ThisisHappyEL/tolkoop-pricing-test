@@ -1,4 +1,4 @@
-# Pricing Recommendation Engine (Тестовое задание ТОЛЬКООПТ)
+# Pricing Recommendation Engine
 
 Решение тестового задания на позицию Python-разработчика: уточнение бизнес-требований, проектирование архитектуры обновления прайс-листов и реализация алгоритма динамической проценки на `Decimal` и `asyncio`.
 
@@ -70,4 +70,3 @@ python3 starter.py
 python3 -m unittest test_starter.py -v
 ```
 *(Также поддерживается запуск через `pytest test_starter.py -v`)*
-```
